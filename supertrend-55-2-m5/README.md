@@ -6,6 +6,12 @@ A Bitcoin scalping strategy with one indicator. It made money for a few weeks in
 
 [Download the zip](supertrend-55-2-m5.zip)
 
+## My video
+
+I build it, test it and watch the test account shrink in [I Tested a 260% Profit Strategy on 5 Years of Bitcoin. A Fly Beat It.](https://youtu.be/vH_sKqePKxY) There is swearing in it.
+
+[![Watch the video: I Tested a 260% Profit Strategy on 5 Years of Bitcoin. A Fly Beat It.](https://raw.githubusercontent.com/psyb0t/multi-symbol-strategy-workshop-strategies/main/supertrend-55-2-m5/video.jpg)](https://youtu.be/vH_sKqePKxY)
+
 ## The rules
 
 - **Buy** when the Supertrend (ATR period 55, factor 2) turns up on the 5 minute chart.
@@ -26,7 +32,7 @@ The first row is those same 64 trades in my test: $26,275.59 before fees, $18,64
 
 | Test | Start | Risk a trade | Trades | Result |
 | --- | --- | --- | --- | --- |
-| The video's 64 trades, 14 August to 7 September 2022 | $10,000 | $500 | 64 | +$18,642.13 |
+| The Switch Stats video's 64 trades, 14 August to 7 September 2022 | $10,000 | $500 | 64 | +$18,642.13 |
 | 13 August to 8 September 2022 | $10,000 | $500 | 78 | +$11,486.70 |
 | From 1 December 2021 | $10,000 | $500 | 15, all lost | $858.36 left after two days |
 | From 1 December 2021 | $100,000 | $500 | 1,094 | $654.24 left on 30 June 2022 |

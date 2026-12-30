@@ -9,6 +9,7 @@ One directory per strategy, named in lowercase with dashes:
 - `README.md`: the rules, where the strategy comes from, and the backtest with its symbol, timeframe, dates and tester model.
 - `Strategies/`, `Signals/`, `Levels/` and, when used, `Exits/`: the files as the expert reads them from its `MultiSymbolStrategyWorkshop` directory in the terminal.
 - `<directory name>.zip`: those same directories at the top level, nothing else.
+- `video.jpg`: the thumbnail of the strategy's video, 1280x720. The README shows it by its full `raw.githubusercontent.com` address and links it to the video, so it also shows on the site.
 
 The table in the root `README.md` has one row per strategy.
 
