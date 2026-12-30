@@ -1,0 +1,61 @@
+# Supertrend 55-2 on Bitcoin, 5 minute chart
+
+A Bitcoin scalping strategy with one indicator. It made money for a few weeks in 2022 and lost over five years, because the exchange's fees were more than twice what its trades earned.
+
+[Download the zip](supertrend-55-2-m5.zip)
+
+## The rules
+
+- **Buy** when the Supertrend (ATR period 55, factor 2) turns up on the 5 minute chart.
+- **Sell** when it turns down.
+- The stop is 0.5% from the signal candle's close and the target is 3%.
+- One trade at a time. While it is open, the opposite signal is ignored and only the stop or the target closes it.
+- It trades every day, weekends included.
+
+The file risks 100 a trade in your account's currency.
+
+## Where it comes from
+
+Switch Stats, [INSANE 260% PROFIT 5 Minute Scalping Strategy Tested 800 TIMES!](https://www.youtube.com/watch?v=TluzSLsLu8o), 8 September 2022. The video shows a profit of $26,450.29 from 64 trades on a $10,000 account, with about $100,000 in each trade and no fees. It also shows a 200 EMA, calls it optional and leaves it out of the test, so it is not in these files.
+
+## The results
+
+The first row is those same 64 trades in my test: $26,275.59 before fees, $18,642.13 after them. Every other row is a whole test, with fees.
+
+| Test | Start | Risk a trade | Trades | Result |
+| --- | --- | --- | --- | --- |
+| The video's 64 trades, 14 August to 7 September 2022 | $10,000 | $500 | 64 | +$18,642.13 |
+| 13 August to 8 September 2022 | $10,000 | $500 | 78 | +$11,486.70 |
+| From 1 December 2021 | $10,000 | $500 | 15, all lost | $858.36 left after two days |
+| From 1 December 2021 | $100,000 | $500 | 1,094 | $654.24 left on 30 June 2022 |
+| 1 December 2021 to 1 December 2026 | $100,000 | $100 | 5,591 | -$73,667.75, with $26,332.25 left |
+
+In the five year test the trades made $48,719.41 before fees, and the fees were $122,387.16. About 16% of the trades won.
+
+How they were run:
+
+- MetaTrader 5 Strategy Tester, M5, the "1 minute OHLC" model.
+- Bitcoin prices and spreads from the exchange Bybit, in UTC.
+- Fees of 0.06% of the trade's size each way in the 2022 tests and 0.055% in the ones that start in December 2021.
+- Funding, which an exchange charges or pays every eight hours, is not counted.
+
+Past results say nothing certain about future ones. Use a demo account.
+
+## Before you run it
+
+Use Multi Symbol Strategy Workshop 2.9 or newer, and follow [the loading steps](../README.md#load-a-strategy). Then change the symbol, because these are the exact files I tested and they name my test symbol, `SYN_BYBIT_BTCUSD`:
+
+1. In Settings, under **Setups**, press **Edit** on **Buy**.
+2. Under **Entry**, press **Choose symbols**, take out `SYN_BYBIT_BTCUSD`, pick your broker's Bitcoin symbol and save.
+3. Do the same for **Sell**.
+
+To repeat the tests that risk $500 a trade, change the risk from 100 to 500 under **Risk**. Nothing else differs between them.
+
+## The files
+
+| File | What it holds |
+| --- | --- |
+| `Strategies/Supertrend 55-2 M5.json` | The two setups, the risk and the limits |
+| `Signals/Supertrend-55-2-turns-up.txt`, `Signals/Supertrend-55-2-turns-down.txt` | The buy and sell signals |
+| `Levels/Buy-stop-half-percent.txt`, `Levels/Sell-stop-half-percent.txt` | The stops |
+| `Levels/Buy-target-3-percent.txt`, `Levels/Sell-target-3-percent.txt` | The targets |

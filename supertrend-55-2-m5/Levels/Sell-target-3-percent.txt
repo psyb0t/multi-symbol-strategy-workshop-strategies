@@ -1,0 +1,2 @@
+# 3% under the signal candle's close, worked out as in the video's test.
+M5.price.value / 1.03

@@ -1,0 +1,2 @@
+# Half a percent under the signal candle's close.
+M5.price.value * 0.995

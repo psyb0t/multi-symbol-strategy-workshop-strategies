@@ -1,0 +1,66 @@
+{
+  "name": "Supertrend 55-2 M5",
+  "oppositeSide": "refuse",
+  "size": {
+    "mode": "money",
+    "value": 100
+  },
+  "limits": {
+    "maxTrades": 1,
+    "maxPerSymbol": 1,
+    "maxOpenRiskPercent": 0,
+    "maxPerDay": 0,
+    "maxSpreadPips": 0,
+    "dailyLossStopPercent": 0,
+    "stopMinSpreads": 0,
+    "stopMaxAtr": 0,
+    "days": "Mo,Tu,We,Th,Fr,Sa,Su",
+    "from": "",
+    "to": "",
+    "zone": "server"
+  },
+  "setups": [
+    {
+      "name": "Buy",
+      "side": "long",
+      "enabled": true,
+      "symbols": [
+        "SYN_BYBIT_BTCUSD"
+      ],
+      "signal": "Supertrend-55-2-turns-up",
+      "stop": "Buy-stop-half-percent",
+      "target": "Buy-target-3-percent",
+      "trail": {
+        "enabled": false,
+        "startAtR": 0,
+        "level": "",
+        "update": "price",
+        "minStepAtr": 0,
+        "moveBack": false
+      },
+      "exits": [],
+      "exitsCheckOn": "bar_close"
+    },
+    {
+      "name": "Sell",
+      "side": "short",
+      "enabled": true,
+      "symbols": [
+        "SYN_BYBIT_BTCUSD"
+      ],
+      "signal": "Supertrend-55-2-turns-down",
+      "stop": "Sell-stop-half-percent",
+      "target": "Sell-target-3-percent",
+      "trail": {
+        "enabled": false,
+        "startAtR": 0,
+        "level": "",
+        "update": "price",
+        "minStepAtr": 0,
+        "moveBack": false
+      },
+      "exits": [],
+      "exitsCheckOn": "bar_close"
+    }
+  ]
+}

@@ -6,7 +6,9 @@ They run in Multi Symbol Strategy Workshop, my expert advisor for MetaTrader 5 a
 
 ## The strategies
 
-There are no strategies here yet.
+| Strategy | Market | What happened in my test | Download |
+| --- | --- | --- | --- |
+| [Supertrend 55-2](supertrend-55-2-m5/README.md) | Bitcoin, M5 | Lost $73,668 of $100,000 in five years. Fees were more than twice what the trades made. | [zip](supertrend-55-2-m5/supertrend-55-2-m5.zip) |
 
 A strategy being here does not mean it makes money. I test strategies I find online and publish the files with the result, good or bad. Use a demo account.
 
