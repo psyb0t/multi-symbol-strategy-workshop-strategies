@@ -53,6 +53,16 @@ My tests ran on a symbol made from Bybit's prices, named `SYN_BYBIT_BTCUSD`. Tha
 
 To repeat the tests that risk $500 a trade, change the risk from 100 to 500 under **Risk**. Nothing else differs between them.
 
+## Set it up with an AI assistant
+
+The assistant follows [the general list](../README.md#what-the-assistant-should-settle-with-you). For this strategy it also checks:
+
+- **The symbol is Bitcoin against the US dollar.** Brokers call it `BTCUSD`, `BTCUSDT`, `XBTUSD` or one of those with a suffix. A Bitcoin future, fund or stock is another market. Both setups, **Buy** and **Sell**, get the same name.
+- **The position fits the account.** With a stop 0.5% away, a trade is about 200 times its risk: risking $100 opens about $20,000 of Bitcoin. Many brokers give crypto low leverage, so the margin can be more than the account has. The lot size also depends on how much Bitcoin one lot is at your broker.
+- **What a trade costs.** At 0.055% each way, a $20,000 trade paid about $22 in fees, over a fifth of what it risked. That is what made this strategy lose. The assistant works out the same number from your broker's spread and commission and tells you before anything runs.
+- **Weekends.** The file trades all seven days. If your broker closes Bitcoin on weekends, your results will differ from mine.
+- **It lost money.** The assistant says so before it sets anything up.
+
 ## The files
 
 | File | What it holds |

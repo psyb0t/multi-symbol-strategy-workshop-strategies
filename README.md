@@ -58,9 +58,26 @@ codex plugin add mql5com-skills@psyb0t
 openclaw skills install @psyb0t/metatrader-multi-symbol-strategy-workshop
 ```
 
-Start a new session in a copy of this repository and say what you want:
+Start a new session in a copy of this repository and say what you want. To set up a strategy from here:
+
+> Use metatrader-multi-symbol-strategy-workshop to set up supertrend-55-2-m5 on my MetaTrader. Read its README first, then ask me what you need to know.
+
+To write a new one:
 
 > Use metatrader-multi-symbol-strategy-workshop to write a strategy that buys EURUSD on the one hour chart when RSI is oversold, with the target at 2 R.
+
+### What the assistant should settle with you
+
+Before it changes a file, the assistant asks about whatever it cannot look up itself:
+
+1. **Platform:** MT5 or MT4, whether the expert is installed and which version, and on MT5 whether the account is hedging or netting.
+2. **Symbol:** the exact name your broker uses in Market Watch, suffix included. It finds the candidates, checks that each is the same market the strategy was tested on, and lets you pick when there are several. It never guesses a name.
+3. **Risk:** how much a trade may lose, in your account's currency. It works out the position that gives, then checks it against the symbol's smallest and largest lot and your free margin.
+4. **Costs:** the symbol's spread, commission and overnight fees, compared with the ones in the strategy's test.
+5. **Trading hours:** whether your broker trades the symbol on every day the strategy does.
+6. **The rest of the account:** other trades and other copies of the expert on it, because the account's limits count them all.
+
+Then it tells you how the strategy did in my test, losses included, and runs it in the Strategy Tester on your symbol. It leaves the expert Off. Switching it On is your decision.
 
 For another assistant, copy the [skill's directory](https://github.com/psyb0t/mql5com-skills/tree/main/.agents/skills/metatrader-multi-symbol-strategy-workshop) into its skills directory.
 
