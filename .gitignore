@@ -30,5 +30,8 @@ htmlcov/
 .nvmrc
 pyrightconfig.json
 node_modules/
+/website/.docusaurus/
+/website/build/
+/website/generated/
 .venv/
 .telemetry/

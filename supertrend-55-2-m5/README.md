@@ -1,6 +1,8 @@
 # Supertrend 55-2 on Bitcoin, 5 minute chart
 
-A Bitcoin scalping strategy with one indicator. It made money for a few weeks in 2022 and lost over five years, because the exchange's fees were more than twice what its trades earned.
+A Bitcoin scalping strategy with one indicator. It made money for a few weeks in 2022 and lost over five years, because fees were more than twice what its trades earned.
+
+**Don't trade this with real money.** It lost most of the account in my five year test. The files are here so you can backtest it yourself.
 
 [Download the zip](supertrend-55-2-m5.zip)
 
@@ -39,11 +41,11 @@ How they were run:
 - Fees of 0.06% of the trade's size each way in the 2022 tests and 0.055% in the ones that start in December 2021.
 - Funding, which an exchange charges or pays every eight hours, is not counted.
 
-Past results say nothing certain about future ones. Use a demo account.
+Past results say nothing certain about future ones.
 
 ## Before you run it
 
-Use Multi Symbol Strategy Workshop 2.9 or newer, and follow [the loading steps](../README.md#load-a-strategy). The files trade `BTCUSD`. If your broker calls Bitcoin something else, change the symbol:
+Use Multi Symbol Strategy Workshop 2.9 or newer, and follow [the loading steps](https://psyb0t.github.io/multi-symbol-strategy-workshop-strategies/load-a-strategy/). The files trade `BTCUSD`. If your broker calls Bitcoin something else, change the symbol:
 
 1. In Settings, under **Setups**, press **Edit** on **Buy**.
 2. Under **Entry**, press **Choose symbols**, take out `BTCUSD`, pick your broker's Bitcoin symbol and save.
@@ -55,7 +57,7 @@ To repeat the tests that risk $500 a trade, change the risk from 100 to 500 unde
 
 ## Set it up with an AI assistant
 
-The assistant follows [the general list](../README.md#what-the-assistant-should-settle-with-you). For this strategy it also checks:
+Install the `metatrader-multi-symbol-strategy-workshop` skill first: [the commands and what to say](https://psyb0t.github.io/multi-symbol-strategy-workshop-strategies/ai-assistant/). The assistant follows [the general list](https://psyb0t.github.io/multi-symbol-strategy-workshop-strategies/ai-assistant/#what-the-assistant-should-settle-with-you). For this strategy it also checks:
 
 - **The symbol is Bitcoin against the US dollar.** Brokers call it `BTCUSD`, `BTCUSDT`, `XBTUSD` or one of those with a suffix. A Bitcoin future, fund or stock is another market. Both setups, **Buy** and **Sell**, get the same name.
 - **The position fits the account.** With a stop 0.5% away, a trade is about 200 times its risk: risking $100 opens about $20,000 of Bitcoin. Many brokers give crypto low leverage, so the margin can be more than the account has. The lot size also depends on how much Bitcoin one lot is at your broker.

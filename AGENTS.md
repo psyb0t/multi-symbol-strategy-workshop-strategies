@@ -12,4 +12,13 @@ One directory per strategy, named in lowercase with dashes:
 
 The table in the root `README.md` has one row per strategy.
 
+The documentation site, https://psyb0t.github.io/multi-symbol-strategy-workshop-strategies/, is built from these:
+
+- `docs/`: the pages about loading, testing and AI assistants. A new page also goes into `GUIDE_PAGES` in `website/lib/site.mjs`.
+- `website/`: the Docusaurus build. It makes one page per strategy from its `README.md` and the text of its files, plus `llms.txt` and `llms-full.txt`. Never edit `website/generated/`.
+
+A strategy's `README.md` starts with its title and a one-line description of 50 to 170 characters, which search results show. Link to the documentation with full site addresses, so the links work on GitHub too.
+
+Run `make docs-test` and `make docs-build` after changing a strategy, `docs/` or `website/`. The build stops on a broken link. A push to `main` publishes the site.
+
 Read [the strategy rules](.agents/rules/strategies.md) before adding or changing a strategy.
