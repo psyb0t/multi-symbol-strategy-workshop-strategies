@@ -43,11 +43,13 @@ Past results say nothing certain about future ones. Use a demo account.
 
 ## Before you run it
 
-Use Multi Symbol Strategy Workshop 2.9 or newer, and follow [the loading steps](../README.md#load-a-strategy). Then change the symbol, because these are the exact files I tested and they name my test symbol, `SYN_BYBIT_BTCUSD`:
+Use Multi Symbol Strategy Workshop 2.9 or newer, and follow [the loading steps](../README.md#load-a-strategy). The files trade `BTCUSD`. If your broker calls Bitcoin something else, change the symbol:
 
 1. In Settings, under **Setups**, press **Edit** on **Buy**.
-2. Under **Entry**, press **Choose symbols**, take out `SYN_BYBIT_BTCUSD`, pick your broker's Bitcoin symbol and save.
+2. Under **Entry**, press **Choose symbols**, take out `BTCUSD`, pick your broker's Bitcoin symbol and save.
 3. Do the same for **Sell**.
+
+My tests ran on a symbol made from Bybit's prices, named `SYN_BYBIT_BTCUSD`. That name is the only thing changed in these files since the five year test.
 
 To repeat the tests that risk $500 a trade, change the risk from 100 to 500 under **Risk**. Nothing else differs between them.
 

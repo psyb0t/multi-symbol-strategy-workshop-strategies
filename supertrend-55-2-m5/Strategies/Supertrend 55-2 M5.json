@@ -25,7 +25,7 @@
       "side": "long",
       "enabled": true,
       "symbols": [
-        "SYN_BYBIT_BTCUSD"
+        "BTCUSD"
       ],
       "signal": "Supertrend-55-2-turns-up",
       "stop": "Buy-stop-half-percent",
@@ -46,7 +46,7 @@
       "side": "short",
       "enabled": true,
       "symbols": [
-        "SYN_BYBIT_BTCUSD"
+        "BTCUSD"
       ],
       "signal": "Supertrend-55-2-turns-down",
       "stop": "Sell-stop-half-percent",
