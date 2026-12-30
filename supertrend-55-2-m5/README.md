@@ -8,9 +8,9 @@ A Bitcoin scalping strategy with one indicator. It made money for a few weeks in
 
 ## My video
 
-I build it, test it and watch the test account shrink in [I Tested a 260% Profit Strategy on 5 Years of Bitcoin. A Fly Beat It.](https://youtu.be/vH_sKqePKxY) There is swearing in it.
+I build it, test it and watch the test account shrink in [I Tested a 260% Profit Strategy on 5 Years of Bitcoin. A Fruit Fly Beat It.](https://youtu.be/vH_sKqePKxY) There is swearing in it.
 
-[![Watch the video: I Tested a 260% Profit Strategy on 5 Years of Bitcoin. A Fly Beat It.](https://raw.githubusercontent.com/psyb0t/multi-symbol-strategy-workshop-strategies/main/supertrend-55-2-m5/video.jpg)](https://youtu.be/vH_sKqePKxY)
+[![Watch the video: I Tested a 260% Profit Strategy on 5 Years of Bitcoin. A Fruit Fly Beat It.](https://raw.githubusercontent.com/psyb0t/multi-symbol-strategy-workshop-strategies/main/supertrend-55-2-m5/video.jpg)](https://youtu.be/vH_sKqePKxY)
 
 ## The rules
 
