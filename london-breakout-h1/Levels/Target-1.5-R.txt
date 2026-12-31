@@ -1,0 +1,2 @@
+# One and a half times the distance from the entry to the stop.
+position.entry + 1.5 * position.risk

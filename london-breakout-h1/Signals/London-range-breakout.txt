@@ -1,0 +1,8 @@
+# A candle opens at or under the 04:00 to 09:00 London range high and closes over it.
+# It is taller than one ATR and shorter than 2.5, and the next candle opens from 10:00 to 22:00 London.
+H1.price.open <= H1.session("london",400,900).high
+and H1.price.close > H1.session("london",400,900).high
+and H1.price.high - H1.price.low > H1.atr(14).value
+and H1.price.high - H1.price.low < 2.5 * H1.atr(14).value
+and H1.time("london").hhmm >= 1000
+and H1.time("london").hhmm <= 2200

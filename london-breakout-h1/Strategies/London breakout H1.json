@@ -1,0 +1,45 @@
+{
+  "name": "London breakout H1",
+  "oppositeSide": "refuse",
+  "size": {
+    "mode": "balance_percent",
+    "value": 2
+  },
+  "limits": {
+    "maxTrades": 1,
+    "maxPerSymbol": 1,
+    "maxOpenRiskPercent": 0,
+    "maxPerDay": 0,
+    "maxSpreadPips": 0,
+    "dailyLossStopPercent": 0,
+    "stopMinSpreads": 0,
+    "stopMaxAtr": 0,
+    "days": "Mo,Tu,We,Th,Fr",
+    "from": "",
+    "to": "",
+    "zone": "server"
+  },
+  "setups": [
+    {
+      "name": "Buy",
+      "side": "long",
+      "enabled": true,
+      "symbols": [
+        "GBPJPY"
+      ],
+      "signal": "London-range-breakout",
+      "stop": "London-range-low",
+      "target": "Target-1.5-R",
+      "trail": {
+        "enabled": false,
+        "startAtR": 0,
+        "level": "",
+        "update": "price",
+        "minStepAtr": 0,
+        "moveBack": false
+      },
+      "exits": [],
+      "exitsCheckOn": "bar_close"
+    }
+  ]
+}

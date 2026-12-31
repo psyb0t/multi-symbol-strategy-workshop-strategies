@@ -13,6 +13,7 @@ They run in Multi Symbol Strategy Workshop, my expert advisor for MetaTrader 5 a
 | Strategy | Market | What happened in my test | Download |
 | --- | --- | --- | --- |
 | [Supertrend 55-2](supertrend-55-2-m5/README.md) | Bitcoin, M5 | Lost $73,668 of $100,000 in five years. Fees were more than twice what the trades made. | [zip](supertrend-55-2-m5/supertrend-55-2-m5.zip) |
+| [London breakout](london-breakout-h1/README.md) | GBPJPY, H1 | Turned $100,000 into $747,019 from 2020 to January 2025, the years its source tested. Lost $1,410 in the 21 months after. | [zip](london-breakout-h1/london-breakout-h1.zip) |
 
 A strategy being here does not mean it makes money. I test strategies I find online and publish the files with the result, good or bad.
 

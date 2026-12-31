@@ -61,9 +61,9 @@ Before it changes a file, the assistant asks about whatever it cannot look up it
 
 1. **Platform:** MT5 or MT4, whether the expert is installed and which version, and on MT5 whether the account is hedging or netting.
 2. **Symbol:** the exact name your broker uses in Market Watch, suffix included. It finds the candidates, checks that each is the same market the strategy was tested on, and lets you pick when there are several. It never guesses a name.
-3. **Risk:** how much a trade may lose, in your account's currency. It works out the position that gives, then checks it against the symbol's smallest and largest lot and your free margin.
+3. **Risk:** how much a trade may lose, in your account's currency or as a percentage of the balance. It works out the position that gives, then checks it against the symbol's smallest and largest lot and your free margin.
 4. **Costs:** the symbol's spread, commission and overnight fees, compared with the ones in the strategy's test.
-5. **Trading hours:** whether your broker trades the symbol on every day the strategy does.
+5. **Trading hours:** whether your broker trades the symbol on every day the strategy does, and which clock its server uses when the rules name a city's time.
 6. **The rest of the account:** other trades and other copies of the expert on it, because the account's limits count them all.
 
 A strategy's page adds the checks that only that strategy needs.
